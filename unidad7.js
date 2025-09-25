@@ -1,0 +1,6 @@
+var nombre = prompt('¿Cual es tu nombre guerrero/a?') 
+alert('!!!Bienvenido/a ' +nombre+ ' la batalla esta por comenzar¡¡¡')
+var heroe = prompt(nombre+ ' ¿cuentanos que tipo de campeon prefieres humano o animal?')
+var poder = prompt(nombre+ ' ¿Dinos si tuvieras un super poder cual te gustaria que fuese?')
+var regalos = prompt(nombre+ ' ¿Cuentanos te gustan los regalos?')
+var numero = prompt('¡¡¡Pues adelante!!! elige un numero del (1) al (8) para saber cual es tu carta favorita')
